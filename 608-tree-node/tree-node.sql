@@ -1,4 +1,4 @@
--- Write your PostgreSQL query statement below
+/* Write your PL/SQL query statement below */
 SELECT id,
     CASE
         WHEN p_id IS NULL THEN 'Root'
